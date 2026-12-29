@@ -1,7 +1,7 @@
 defaultUser: guest
 app:
-  image: vprocontainers/vprofileapp
-  tag: latest
+  image: 423741523876.dkr.ecr.us-east-1.amazonaws.com/vprofileappimg
+  tag: 13e8d0f
   replicas: 1
   containerPort: 8080
   servicePort: 8080
